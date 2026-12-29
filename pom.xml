@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns="http://apache.org" xmlns:xsi="http://w3.org"
+	xsi:schemaLocation="http://apache.org https://apache.org">
 	<modelVersion>4.0.0</modelVersion>
 	
 	<groupId>org.netology</groupId>
@@ -12,12 +12,20 @@
 		<maven.compiler.source>1.8</maven.compiler.source>
 		<maven.compiler.target>1.8</maven.compiler.target>
 	</properties>
+
+	<scm>
+		<connection>scm:git:https://github.com/ilyapatis/example-teamcity.git</connection>
+		<developerConnection>scm:git:https://github.com/ilyapatis/example-teamcity.git</developerConnection>
+		<url>https://github.com/ilyapatis/example-teamcity</url>
+	</scm>
+
 	<distributionManagement>
 		<repository>
-				<id>nexus</id>
-				<url>http://51.250.13.64:8081/repository/maven-releases</url>
+			<id>nexus</id>
+			<url>http://89.169.137.18:8081/repository/maven-releases</url>
 		</repository>
 	</distributionManagement>
+
 	<dependencies>
 		<dependency>
 			<groupId>junit</groupId>
