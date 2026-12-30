@@ -148,18 +148,11 @@ under the License.
    | server for that repository.
    |-->
   <mirrors>
-    <!-- mirror
-     | Specifies a repository mirror site to use instead of a given repository. The repository that
-     | this mirror serves has an ID that matches the mirrorOf element of this mirror. IDs are used
-     | for inheritance and direct lookup purposes, and must be unique across the set of mirrors.
-     |
     <mirror>
-      <id>mirrorId</id>
-      <mirrorOf>repositoryId</mirrorOf>
-      <name>Human Readable Name for this Mirror.</name>
-      <url>http://my.repository.com/repo/path</url>
+      <id>jetbrains-mirror</id>
+      <mirrorOf>jetbrains-all,JetBrains</mirrorOf>
+      <url>http://84.201.131.223:8081/repository/jetbrains-proxy/</url>
     </mirror>
-     -->
   </mirrors>
 
   <!-- profiles
