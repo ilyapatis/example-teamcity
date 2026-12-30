@@ -47,7 +47,6 @@ object Build : BuildType({
                 equals("teamcity.build.branch", "master")
             }
             goals = "clean deploy"
-            runnerArgs = "-X"
             userSettingsSelection = "global-settings"
         }
         maven {
